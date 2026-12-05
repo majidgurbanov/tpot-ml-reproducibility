@@ -1,0 +1,30 @@
+{
+  "seed": 42,
+  "primary_training_cap": null,
+  "sensitivity_training_cap": 6000,
+  "rf_parameters": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "class_weight": null,
+    "criterion": "gini",
+    "max_depth": null,
+    "max_features": "sqrt",
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 2,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 100,
+    "n_jobs": 2,
+    "oob_score": false,
+    "random_state": 42,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "unit": "alert event",
+  "primary_evaluation": "sensor-source excluded; known-source test rows; missing-source rows retained in original training partitions",
+  "features_A": "permissive flattened fields excluding category, signature and signature_id",
+  "features_B": "ports, transport/application protocol, IP version, direction, available TCP flags"
+}

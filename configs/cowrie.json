@@ -1,0 +1,108 @@
+{
+  "seed": 42,
+  "primary_metric": "macro_f1",
+  "selection": "training_only_group_validation_20_percent",
+  "training_cap": 12000,
+  "splits": [
+    "session_random_stratified",
+    "temporal_80_percent_elapsed_time_purged",
+    "source_ip_group_80_20"
+  ],
+  "ci": "300_source_IP_cluster_bootstrap_percentile_test_only",
+  "login_target": "first observed login success versus failed among sessions with later login; pre-first-login features; retrospective landmark",
+  "command_target": "command.input after connection+1 second through observed session.closed; exclude earlier commands and censored sessions",
+  "models": {
+    "Dummy": {
+      "constant": null,
+      "random_state": 42,
+      "strategy": "prior"
+    },
+    "LogisticRegression": {
+      "C": 1.0,
+      "class_weight": "balanced",
+      "dual": false,
+      "fit_intercept": true,
+      "intercept_scaling": 1,
+      "l1_ratio": null,
+      "max_iter": 1500,
+      "multi_class": "deprecated",
+      "n_jobs": null,
+      "penalty": "l2",
+      "random_state": 42,
+      "solver": "lbfgs",
+      "tol": 0.0001,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "DecisionTree": {
+      "ccp_alpha": 0.0,
+      "class_weight": "balanced",
+      "criterion": "gini",
+      "max_depth": 8,
+      "max_features": null,
+      "max_leaf_nodes": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 15,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "random_state": 42,
+      "splitter": "best"
+    },
+    "RandomForest": {
+      "bootstrap": true,
+      "ccp_alpha": 0.0,
+      "class_weight": "balanced",
+      "criterion": "gini",
+      "max_depth": 12,
+      "max_features": "sqrt",
+      "max_leaf_nodes": null,
+      "max_samples": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 5,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "n_estimators": 150,
+      "n_jobs": 2,
+      "oob_score": false,
+      "random_state": 42,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "SVM": {
+      "C": 1,
+      "break_ties": false,
+      "cache_size": 256,
+      "class_weight": "balanced",
+      "coef0": 0.0,
+      "decision_function_shape": "ovr",
+      "degree": 3,
+      "gamma": "scale",
+      "kernel": "rbf",
+      "max_iter": -1,
+      "probability": false,
+      "random_state": 42,
+      "shrinking": true,
+      "tol": 0.001,
+      "verbose": false
+    },
+    "KNN": {
+      "algorithm": "auto",
+      "leaf_size": 30,
+      "metric": "minkowski",
+      "metric_params": null,
+      "n_jobs": 2,
+      "n_neighbors": 15,
+      "p": 2,
+      "weights": "uniform"
+    }
+  },
+  "versions": {
+    "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+    "numpy": "1.26.4",
+    "sklearn": "1.5.2",
+    "scipy": "1.13.1"
+  },
+  "limitations": "single sensor; no packet arrival timestamp; default one-second landmark chosen before results; observational session closure; first-login cut is retrospective and not deployable fixed-time forecast"
+}

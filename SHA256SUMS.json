@@ -1,0 +1,15 @@
+{
+  "README.md": "57f225a1c63e757ac9a4003dd5df37c6d3f5199e0a6d4c5aad871084be0e77a0",
+  "REPRODUCIBILITY.md": "9db76d46c41e32b5474212f5e0649bc15c56e321b8717754128bfe906395d308",
+  "requirements.txt": "42bf65f627ac2c70df3f7b72e5aa85aa9c5b810e83a47e1173b55e7c5d4a5c91",
+  "configs/cowrie.json": "6436e2d0803b944b854be9fda861d816aed52943bfe254de4b25bd8d7974992d",
+  "configs/suricata.json": "363ecb9397fc09a85e3323b03f3b4237faa9aaad5adc54cdc30c2af4036620f4",
+  "configs/transition.json": "f240228328aad03183a132f8761a9473a6755e1a72e3f91d68f2538d96a2f735",
+  "results/cowrie.csv": "78c4c3672db94ea4e46e6aa180fcebd70f5f8d7e5a5c8e6c508d0a585086ffd9",
+  "results/multiservice.csv": "fa63924b21db136e4bbd07d8a98026b135f42637f286995b60aa5b8480cd6278",
+  "results/suricata_ablation.csv": "07d480d407d37f7b49aa4a1da9acc2451289f7dcc1c0af64f95d07c3d3dcc950",
+  "results/suricata_factorial.csv": "dcfb62a915068cf9d87618dcbab1e12d2a21f84529eeaf3c251138adde34edfd",
+  "results/suricata_primary.csv": "90e556f221ae1ee5abc8d12f999d0dd5d07a8aadd0a9ae919fb8be0a550d75f6",
+  "results/transition.csv": "f2bbfcd2a56a2f2892f8a080f4a81f831d7c0742ba78ba41f93f8465b69806c5",
+  "scripts/summarize_results.py": "5ca59ae626d9fdd5dd6521f358a0f1ace70cbdc6684fb0ea06282302a65a6143"
+}

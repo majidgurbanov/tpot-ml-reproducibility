@@ -1,0 +1,15 @@
+{
+  "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "numpy": "1.26.4",
+  "scipy": "1.13.1",
+  "sklearn": "1.5.2",
+  "joblib": "1.4.2",
+  "seed": 20261122,
+  "command": "python -u analysis_output/ml_30min/run_ml.py",
+  "input_sha256": {
+    "ml_candidates_v2.csv": "b8c64c2ed080afc89ce70c8cbeba2b07173bec0dc51bd6c62cee26a8a90c8900",
+    "ml_eligibility_v2.csv": "c248173583090f988cfb21c87ff05282357a4ae6a967bba8ae2d6d6ed4c1bbfa",
+    "update_analysis_v2.py": "f83384c0ec8714ad7a0a498e66cdbf968e5b86e980bf4011382ac2eb24bb50d1"
+  }
+}
